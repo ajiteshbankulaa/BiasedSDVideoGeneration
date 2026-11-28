@@ -1,0 +1,12 @@
+Run these commands from code/workspace in PowerShell with Python 3.10 and a CUDA-capable GPU.
+
+    py -3.10 -m venv .venv
+    . .\.venv\Scripts\Activate
+    python -m pip install --upgrade pip
+    python -m pip install -r reqs.txt
+
+Run python basline_noir_render.py to generate baseline videos and activation
+metrics from the images in WesImages. The default model is downloaded when
+needed. Run python lumiModBias.py or python locked.py after generating the
+baseline metrics. The plotting scripts read experiment CSVs from their
+configured relative paths. Check those paths against the run you want to plot.

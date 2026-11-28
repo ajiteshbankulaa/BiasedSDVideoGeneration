@@ -1,0 +1,33 @@
+#############################################################
+# reqs.txt  –  Stable-Diffusion + attribution
+# Python: 3.10 / 3.11   |  CUDA: 12.1 (driver ≥ 535)
+#############################################################
+
+# --- tell pip where the GPU wheels live --------------------
+--extra-index-url https://download.pytorch.org/whl/cu121
+
+# --- Core: diffusion stack ---------------------------------
+torch==2.2.2+cu121
+torchvision==0.17.2+cu121
+torchaudio==2.2.2+cu121        # not strictly needed but nice to match versions
+diffusers==0.29.0
+transformers==4.38.1
+accelerate==1.7.0
+safetensors==0.5.3
+
+# --- Interpretability / analysis ---------------------------
+captum==0.7.0                  # Integrated Gradients, SmoothGrad, etc.
+open_clip_torch==2.24.0        # ViT-L/14 CLIPScore
+scikit-learn==1.5.0
+opencv-python==4.10.0.82
+
+# --- Utilities ---------------------------------------------
+pyyaml==6.0.2
+tqdm==4.67.1
+notebook==7.2.0                # (optional) Jupyter
+
+
+seaborn
+pandas
+matplotlib
+scipy
